@@ -115,7 +115,7 @@ const normal = loadPlugin()
 const normalApplied = applyFake(normal.plugin)
 
 check('manifest declares the bundle and client export', () => {
-  assert.equal(pkg.name, '@local/dsh-date-clock')
+  assert.equal(pkg.name, 'dsh-date-clock')
   assert.equal(pkg.type, 'module')
   assert.equal(pkg.exports['.'], './index.js')
   assert.equal(pkg.exports['./client'], './client.js')
@@ -133,7 +133,7 @@ check('manifest declares the bundle and client export', () => {
 check('bundle patch inserts the plugin row', () => {
   const patch = readFileSync(join(root, 'cordis.patch.yml'), 'utf8')
   assert.match(patch, /id:\s*date-clock/)
-  assert.match(patch, /name:\s*'@local\/dsh-date-clock'/)
+  assert.match(patch, /name:\s*dsh-date-clock/)
 })
 
 check('locale metadata and icon exist and parse', () => {

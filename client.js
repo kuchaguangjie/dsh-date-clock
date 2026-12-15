@@ -3,7 +3,7 @@
  * session header's right-hand utility row and keeps it in sync with the local clock.
  */
 window.__ModuleLoader__.load({
-  id: '@local/dsh-date-clock',
+  id: 'dsh-date-clock',
   factory(require) {
     const React = require('react');
     const h = React.createElement;

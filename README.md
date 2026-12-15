@@ -2,6 +2,12 @@
 
 在 DSH Web 会话标题栏右侧的已有工具行中显示当前日期、星期和实时时钟；如果当天是中国法定节假日，会同时显示节假日名称。它不占用新的一行，只在打开会话时显示。
 
+## 安装
+
+- GitHub：<https://github.com/kuchaguangjie/dsh-date-clock>
+- npm：`dsh-date-clock`
+- 在 DSH 的 **Plugins → Add plugin** 中搜索 `dsh-date-clock`，或在命令行运行 `dsh plugin --profile web add dsh-date-clock`。
+
 ## 行为
 
 - 每秒刷新一次，使用浏览器本地时区和系统时间。

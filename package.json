@@ -1,8 +1,9 @@
 {
-  "name": "@local/dsh-date-clock",
+  "name": "dsh-date-clock",
   "version": "1.0.0",
   "description": "Shows the date, weekday, live clock, and today's Chinese statutory holiday in the DSH Web session header toolbar.",
   "author": "kuchaguangjie",
+  "license": "MIT",
   "homepage": "https://github.com/kuchaguangjie/dsh-date-clock#readme",
   "repository": {
     "type": "git",
