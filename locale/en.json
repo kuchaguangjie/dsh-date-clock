@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Date and clock",
+    "description": "Shows the current date, weekday, and a live clock at the right end of the existing session header toolbar without adding a new row, plus the holiday name on Chinese statutory holidays. Includes the official 2025–2027 schedules and falls back to statutory holiday rules in later years, with lunar festival data through 2100."
+  }
+}

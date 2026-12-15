@@ -1,0 +1,3 @@
+- insert:
+    - id: date-clock
+      name: '@local/dsh-date-clock'
